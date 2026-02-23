@@ -1,0 +1,125 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+
+.logo{
+    color: white;
+    font-size: 24px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+
+h1 {
+    color: #ccc;
+}
+
+
+
+.logo{
+    color: white;
+    font-size: 24px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+
+nav a{
+    color: white;
+    text-decoration: none;
+    margin-left: 25px;
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+nav a:hover,
+nav a.active{
+    color: #00f7ff;
+}
+
+header{
+    width: 80%;
+    padding: 20px 50px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: rgba(255,255,255,0.1);
+    backdrop-filter: blur(10px);
+}
+nav a{
+    color: white;
+    text-decoration: none;
+    margin-left: 25px;
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+nav a:hover,
+nav a.active{
+    color: #00f7ff;
+}h1 {
+    color: #ccc;
+}
+
+
+
+/* Full page */
+body {
+    min-height: 100vh;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(to right, #4e7c85, #9fb3b8);
+}
+
+/* Main container box */
+.hire-container {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+
+    text-align: center;
+    padding: 50px 60px;
+    border: 3px solid white;
+    border-radius: 15px;
+    background-color: rgba(255, 255, 255, 0.08);
+    backdrop-filter: blur(10px);
+}
+
+/* Title */
+.hire-container h1 {
+    font-size: 40px;
+    color: white;
+    margin-bottom: 30px;
+}
+
+/* Email icon box */
+.email-box {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    width: 80px;
+    height: 80px;
+    border: 2px solid white;
+    border-radius: 12px;
+    margin-bottom: 20px;
+    font-size: 35px;
+    color: #ff4d4d;
+    background-color: rgba(255, 255, 255, 0.1);
+}
+
+/* Email link */
+.hire-container a {
+    display: block;
+    font-size: 18px;
+    color: #ffffff;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.hire-container a:hover {
+    text-decoration: underline;
+}

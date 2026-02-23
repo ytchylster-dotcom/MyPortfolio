@@ -1,0 +1,267 @@
+*{
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+text-decoration: none;
+border: none;
+outline:none;
+font-family:'Poppins', sans-serif;
+}
+html {
+    font-size:62.5%;
+}
+body{
+    width: 100%;
+    height:100%;
+    overflow-x:hidden;
+    background: linear-gradient(to bottom right, #093f4a, #0e7f70);
+
+}
+header{
+    margin-top:20px;
+    position: fixed;
+    top:0;
+    left:0;
+    width:100%;
+    padding: 1rem 9%;
+    background-color:transparent;
+    filter:drop-shadow(10px);
+    display: flex;
+    justify-content: space-between;
+    z-index:100;
+}
+.logo{
+    font-size:3rem;
+    color:rgb(255, 255, 255);
+    font-weight: 800;
+    cursor:pointer;
+    transition: 0.5s ease;
+}
+.logo:hover{
+transform:scale(1.1);
+}
+nav a{
+    font-size:1.8rem;
+    color:white;
+    margin-left:4rem;
+    font-weight:500;
+    transition:0.3s ease;
+    border-bottom:3px solid transparent;
+}
+nav a:hover,
+nav a.active{
+    color:aquamarine;
+    border-bottom:3px solid #1c788a;}
+    
+@media (max-width:995px){
+    .home {
+        flex-direction: column-reverse;
+        text-align:center; 
+        gap: 2rem;
+        padding-top: 12rem; 
+    }
+    
+   nav{
+    position:absolute;
+    top:0;
+    right:0;
+    width:20%;
+    border-left: 3px solid #1c788a;
+    border-bottom: 3px solid #1c788a;
+    border-bottom-left-radius: 2rem;
+    padding: 1rem;
+    background-color:transparent;
+    border-top:0.1rem solid #032722;}
+
+nav.active{
+    display:block;
+}
+nav a:hover,
+nav a.active{
+    padding:1rem;
+    border-radius:0.5rem;
+    border-bottom:0.5rem solid #0d3942;
+    }
+nav a{
+    display:block;
+    font-size:1.5rem;
+    margin:2.5rem 0;
+}
+}
+
+section{
+    min-height:100vh;
+    padding:5rem 9% 5rem;
+}
+.home{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    gap:8rem;
+   background: linear-gradient(to bottom right, #000000, #027b6b);
+} 
+.home .home-content h1{
+    font-size:6rem;
+    font-weight:700;
+    line-height:1.3;
+}
+span {
+    color: #21e6df
+}
+.home-content h3 {
+font-size:4rem;
+margin-bottom:1rem;
+font-weight:700;
+}
+.home-content p{
+    font-size:1.6rem;
+}
+.home-img{
+    border-radius:50%;
+}
+.home-img img{
+    position:relative;
+    width:32vw;
+    border-radius:50%;
+    box-shadow:0 0 25px soli #0e7f70;
+    cursor:pointer;
+    transition: o.2s linear;
+}
+.home-img img:hover{
+    font-size:1.8rem;
+    font-weight:500;
+}
+.social-links a{
+    display:inline-flex;
+    justify-content:center;
+    align-items:center;
+    width:4rem;
+    height:4rem;
+    background-color: transparent;
+    border: 0.2rem solid #21e6df;
+    font-size:2rem;
+    border-radius:50%;
+    margin:3rem 1.5rem 3rem 0;
+    transition:0.3 ease;
+    color:white;
+    }
+.social-links a:hover{
+    color:black;
+    transform:scale(1.3) translateY(-5px);
+    background-color:#032722;
+    box-shadow: 0 0 25px #21e6df;
+
+}
+.btn{
+    display:inline-block;
+    padding: 1rem 2.8rem;
+    background-color: black;
+    border-radius: 4rem;
+    font-size: 1.6rem;
+    color:#0e7f70;
+    letter-spacing: 0.3rem;
+    font-weight: 600;
+    border: 2px solid #1c788a;
+    transition: 0.3s ease;
+    cursor: pointer;
+}
+.btn:hover{
+    transform:scale3d(1.03);
+    background-color:#21e6df;
+    color: black;
+    box-shadow: 0 0 25px #21e6df;
+}
+  .home {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 5rem;
+    min-height: 100vh;
+    padding: 0 10%;
+    background: #081b29;
+    color: white;
+}
+
+.home-content h3 {
+    font-size: 32px;
+    font-weight: 700;
+}
+
+.home-content h1 {
+    font-size: 56px;
+    font-weight: 700;
+    margin: -3px 0;
+}
+
+
+.typing-text {
+    font-size: 34px;
+    font-weight: 600;
+    min-width: 280px;
+}
+
+.typing-text span {
+    position: relative;
+    color: #21e6df;
+}
+
+
+.typing-text span::before {
+    content: "Freelancer";
+    animation: words 20s infinite;
+}
+
+
+.typing-text span::after {
+    content: "";
+    position: absolute;
+    right: -10px;
+    top: 0;
+    height: 100%;
+    border-left: 3px solid #21e6df;
+    animation: cursor 0.6s infinite;
+}
+
+
+.home-img img {
+    width: 400px; 
+    border-radius: 50%;
+    box-shadow: 0 0 25px #21e6df;
+}
+
+
+@keyframes words {
+    0%, 20% { content: "Freelancer"; }
+    21%, 40% { content: "Virtual Assistant"; }
+    41%, 60% { content: "Data Entry Specialist"; }
+    61%, 80% { content: "Automator"; }
+    81%, 100% { content: "Video Editor"; }
+}
+
+
+@keyframes cursor {
+    0%, 100% { opacity: 1; }
+    50% { opacity: 0; }
+}
+@media(max-width:1000px){
+    .home{
+        gap:4rem;
+    }
+}
+
+@media (max-width: 995px) {
+    .home {
+        flex-direction: column; 
+        text-align: center;
+        padding-top: 5rem 4rem;
+    }
+
+    .home-content h1 {
+        font-size: 4rem;
+    }
+
+    .home-img img {
+        width: 300px;
+        margin-top: 0;
+    }
+}

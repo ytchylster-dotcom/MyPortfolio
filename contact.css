@@ -1,0 +1,103 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+
+body{
+    min-height: 100vh;
+    background: linear-gradient(135deg, #000000, #3c0404);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+
+header{
+    width: 80%;
+    padding: 20px 50px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: rgba(255,255,255,0.1);
+    backdrop-filter: blur(10px);
+}
+h1 {
+    color: #ccc;
+}
+
+
+
+.logo{
+    color: white;
+    font-size: 24px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+
+nav a{
+    color: white;
+    text-decoration: none;
+    margin-left: 25px;
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+nav a:hover,
+nav a.active{
+    color: #00f7ff;
+}
+
+
+p {
+    margin: 20px 0;
+    text-align: center;
+}
+
+
+i {
+    font-size: 30px;
+    padding: 15px;
+    border: 2px solid #ccc;
+    border-radius: 10px;
+    display: inline-block;
+    margin-bottom: 10px;
+    transition: 0.3s;
+}
+
+
+i:hover {
+    transform: scale(1.1);
+    border-color: rgb(255, 255, 255);
+}
+i {
+    display: inline-block;
+    margin-top: 10px;
+    padding: 8px 15px;
+    border: 2px solid white;
+    border-radius: 8px;
+    text-decoration: none;
+    color: white;
+    font-weight: 500;
+    transition: 0.3s;
+}
+ 
+.fa-envelope {
+    color: #EA4335;
+}
+
+.fa-linkedin {
+    color: #0077B5;
+}
+
+.fa-github {
+    color: #171515;
+}
+
+.fa-telegram {
+    color: #0088cc;
+}
+
